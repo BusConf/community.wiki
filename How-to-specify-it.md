@@ -1,0 +1,1 @@
+[How to specifiy it! !n Java!](http://johanneslink.net/how-to-specify-it/)
